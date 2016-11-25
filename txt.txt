@@ -1,1 +1,1 @@
-unix=1480102983 sequence=2917 nonce=649f7e3fe6cf4fbabd4283d320dbd618
+unix=1480110064 sequence=2918 nonce=780e3f8d7e044275b73be75ce83b095f
